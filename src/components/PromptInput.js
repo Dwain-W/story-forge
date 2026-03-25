@@ -1,4 +1,4 @@
-function PromptInput({ prompt, setPrompt, handleGenerate }) {
+function PromptInput({ prompt, setPrompt, handleGenerate, isGenerating }) {
   return (
     <section className="prompt-panel">
       <div className="prompt-heading">
@@ -12,13 +12,15 @@ function PromptInput({ prompt, setPrompt, handleGenerate }) {
         placeholder="Enter your prompt..."
         value={prompt}
         onChange={(e) => setPrompt(e.target.value)}
+        disabled={isGenerating}
       />
 
       <button
         className="generate-button"
         onClick={handleGenerate}
+        disabled={isGenerating}
       >
-        Generate
+        {isGenerating ? "Generating..." : "Generate"}
       </button>
     </section>
   );

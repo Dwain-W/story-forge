@@ -3,7 +3,7 @@ function ImageGrid({ images }) {
     <section className="image-section">
       <div className="image-section-heading">
         <h2>Image Grid</h2>
-        <p>Each click adds another fake concept card to the gallery.</p>
+        <p>Your saved projects appear here after login and generation.</p>
       </div>
 
       <div className="image-grid">
